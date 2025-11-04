@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    overflow-y: hidden;
+}
+
+header {
+    padding: 20px 0;
+}
+
+.header-container {
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: 500;
+    transition: 0.7s;
+}
+
+nav ul li a:hover {
+    color: hsl(229, 71%, 51%);
+}
+
+.btn button {
+    gap: 15px;
+    background-color: transparent;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+.btn-2{
+    border: 1px solid #3b3b3b;
+    border-radius: 10px;
+}
+
+/* -----------------main-------------------- */
+
+
+main {
+    padding: 100px 0;
+}
+
+.main-container {
+    max-width: 60%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-text {
+    max-width: 500px;
+}
+
+.main-text h1 {
+    font-size: 90px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    animation: h1 1s ease-in-out;
+}
+
+.main-text p {
+    font-size: 25px;
+    margin: 30px 0;
+    line-height: 1.5;
+    color: hsl(0, 0%, 59%);
+    animation: p 1.5s ease-in-out;
+}
+
+.main-btn {
+    color: aliceblue;
+    background-color: rgb(0, 0, 0);
+    padding: 15px 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.7s;
+    animation: button 2s ease-in-out;
+}
+
+.main-btn:hover {
+    background-color: rgb(255, 6, 6);
+}
+
+.main-img img {
+    max-width: 500px;
+    margin-left: 100px;
+    animation: img 2.5s ease-in-out;
+}
+
+@keyframes h1{
+    from {
+        margin-left: -100px;
+        opacity: 0;
+    }
+    to {
+        margin-left: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes p{
+    from {
+        margin-left: -100px;
+        opacity: 0;
+    }
+    to {
+        margin-left: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes button{
+    from {
+        margin-left: -100px;
+        opacity: 0;
+    }
+    to {
+        margin-left: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes img{
+    from {
+        margin-left: -500px;
+        opacity: 0;
+    }
+    to {
+        margin-right: 0;
+        opacity: 1;
+    }
+}
+
+/* ---------------footer------------------ */
+
+footer {
+    max-width: 90%;
+    position: relative;
+    bottom: 190px;
+    left: 390px;  
+}
+
+.client-logo {
+    display: flex;
+    align-items: center;
+    padding: 50px 0;
+    gap: 80px;
+}
+
